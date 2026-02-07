@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Be My Valentine ❤️</title>
+<style>
+body {margin:0; font-family:Poppins,sans-serif; background:#ffdde1; text-align:center; overflow-x:hidden;}
+h1,h2,h3,p {color:#d10057;}
+.container {padding:20px;}
+.btn {background:#ff4b84; color:white; padding:12px 22px; border-radius:10px; margin:10px; border:none; font-size:18px; cursor:pointer;}
+.btn:hover{background:#ff1f6f;}
+.hearts{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;overflow:hidden; z-index:-1;}
+@keyframes fall{0%{transform:translateY(-10vh) rotate(0deg); opacity:1;}100%{transform:translateY(110vh) rotate(360deg);opacity:0;}}
+.heart{position:absolute;color:pink;font-size:20px;animation:fall linear infinite;}
+.gif{width:260px;border-radius:10px;margin:20px 0;}
+.why-love{font-size:20px;margin-top:20px;line-height:35px;}
+</style>
+</head>
+<body>
+
+
+<div class="hearts"></div>
+
+
+<!-- Music -->
+<audio autoplay loop>
+<source src="https://cdn.pixabay.com/audio/2024/01/09/audio_fa403b016b.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- Page 1 -->
+<div id="page1" class="container">
+<h1>Will You Be My Valentine? 💖</h1>
+<img class="gif" src="https://media.tenor.com/IYdfN_7x_p4AAAAC/bubu-kiss-dudu.gif">
+<br>
+<button class="btn" onclick="showPage(2)">Yes ❤️</button>
+<button class="btn" onclick="alert('No option disabled 😡 you have to choose YES! 😂❤️')">No 😡</button>
+</div>
+
+
+<!-- Page 2 -->
+<div id="page2" class="container" style="display:none;">
+<h1>Choose Your Gift 🎁</h1>
+<button class="btn" onclick="showPage(3)">Gift 1 🎀</button>
+<button class="btn" onclick="showPage(4)">Gift 2 💝</button>
+<button class="btn" onclick="showPage(5)">Gift 3 💘</button>
+</div>
+
+
+<!-- Gift 1 - MCQ -->
+<div id="page3" class="container" style="display:none;">
+<h2>Do you want me in your life forever? ♾️❤️</h2>
+<img class="gif" src="https://media.tenor.com/IYdfN_7x_p4AAAAC/bubu-kiss-dudu.gif">
+<br>
+<button class="btn" onclick="alert('Yessss I want you too baby ❤️')">Yes</button>
+<button class="btn" onclick="alert('Liar 😭 You love me 😡')">No</button>
+<button class="btn" onclick="alert('Bad choice 😤')">Never</button>
+<button class="btn" onclick="alert('Always baby ❤️♾️')">Always</button>
+</div>
+
+
+<!-- Gift 2 - Lovely Message -->
+<div id="page4" class="container" style="display:none;">
+<h2>My Love 💗</h2>
+<img class="gif" src="https://media.tenor.com/5748791747116434119.gif">
+<p>
+You are the most precious thing in my life 💖<br>
+And you mean everything to me babyy ✨🌸🥹<br>
+Aap meri life ke vo insan ho jisse mea kabhi kho ni skti 💗<br>
+Aap se jada important meri life me koi ni h 😘😘<br>
+Aapke liye mea apni jaan bhi de skti hu 🥹<br>
+Mea chhti hu ki aap meri life me hmesha rho<br>
+Ham akhri saas tak sath rhe<br>
+Or hmesha aise hi ek dusre se pyaar krte rhe 💞💞❤️‍🩹<br>
+I JUST WANT YOU FOREVER IN MY LIFE ♾️❤️
+</p>
+</div>
+
+
+<!-- Gift 3 - Love + Why I Love You -->
+<div id="page5" class="container" style="display:none;">
+<h2>I Love You Baby 💗</h2>
+<img class="gif" src="https://media.tenor.com/8359461075368888806.gif">
+<p>
+I LOVE YOUUUU BABY 💗 MORE THAN ANYTHING 🌸✨❤️<br>
+FOREVER AND EVER ❤️😘😘😘❤️❤️❤️😘❤️❤️❤️❤️❤️😘😘😘😘
+</p>
+
+
+<h3>Why I Love You ❤️</h3>
+<ul class="why-love">
+<li>You are so cute 🥰</li>
+<li>You are my everything 💓</li>
+<li>You are amazing 😍</li>
+<li>You are my whole world 🌍</li>
+</ul>
+</div>
+
+
+<script>
+function showPage(n){document.querySelectorAll('.container').forEach(p=>p.style.display='none');document.getElementById('page'+n).style.display='block';}
+setInterval(()=>{
+const heart=document.createElement('div');heart.classList.add('heart');heart.innerHTML='💖';
+heart.style.left=Math.random()*100+'vw';heart.style.animationDuration=(Math.random()*3+3)+'s';
+document.body.appendChild(heart);setTimeout(()=>heart.remove(),5000);
+},400);
+</script>
+
+
+</body>
+</html>
